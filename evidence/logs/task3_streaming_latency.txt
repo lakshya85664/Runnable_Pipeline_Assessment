@@ -1,0 +1,19 @@
+=================================================================
+TASK 3 — STREAMING LATENCY
+=================================================================
+
+SYNCHRONOUS STREAM
+Response: Processed: EXPLAIN WHY STREAMING IMPROVES PERCEIVED RESPONSE LATENCY.
+Chunks: 12
+Time to first chunk: 0.012 ms
+Total stream time: 333.013 ms
+
+ASYNCHRONOUS STREAM
+Response: Processed: EXPLAIN WHY STREAMING IMPROVES PERCEIVED RESPONSE LATENCY.
+Chunks: 12
+Time to first chunk: 0.064 ms
+Total stream time: 347.065 ms
+
+TASK 3 COMPLETED
+Trace: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\traces\task3_streaming_latency.json
+Output: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\evidence\outputs\task3_streaming_latency_output.json

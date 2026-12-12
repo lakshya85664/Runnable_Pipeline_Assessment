@@ -1,0 +1,16 @@
+=================================================================
+TASK 4 — BACKPRESSURE
+=================================================================
+
+Total inputs: 50
+Completed: 50
+Failed: 0
+Maximum concurrency: 4
+Peak active operations: 4
+Queued requests: 46
+Elapsed seconds: 0.8186
+Concurrency limit respected: True
+
+TASK 4 COMPLETED
+Trace: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\traces\task4_backpressure.json
+Output: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\evidence\outputs\task4_backpressure_output.json

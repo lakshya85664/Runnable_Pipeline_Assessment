@@ -1,0 +1,23 @@
+{
+  "task": "Task 3 - Streaming Latency",
+  "status": "passed",
+  "measurement_type": "simulated incremental streaming",
+  "chunk_size": 6,
+  "chunk_delay_seconds": 0.03,
+  "sync": {
+    "response": "Processed: EXPLAIN WHY STREAMING IMPROVES PERCEIVED RESPONSE LATENCY.",
+    "chunks": 12,
+    "time_to_first_chunk_ms": 0.012,
+    "total_stream_time_ms": 333.013
+  },
+  "async": {
+    "response": "Processed: EXPLAIN WHY STREAMING IMPROVES PERCEIVED RESPONSE LATENCY.",
+    "chunks": 12,
+    "time_to_first_chunk_ms": 0.064,
+    "total_stream_time_ms": 347.065
+  },
+  "outputs_identical": true,
+  "max_steps": 5,
+  "max_input_tokens": 500,
+  "timeout_seconds": 10
+}

@@ -1,0 +1,85 @@
+{
+    "task": "Task 5 - Cancellation",
+    "status": "passed",
+    "timestamp": "2026-12-12T15:59:14.055916+00:00",
+    "configuration": {
+        "input_count": 20,
+        "max_concurrency": 4,
+        "processing_delay_seconds": 0.2,
+        "cancel_after_seconds": 0.05
+    },
+    "metrics": {
+        "input_count": 20,
+        "completed_count": 0,
+        "cancelled_count": 20,
+        "failed_count": 0,
+        "active_count": 0,
+        "peak_active_count": 4,
+        "max_concurrency": 4,
+        "elapsed_seconds": 0.0604,
+        "cleanup_successful": true,
+        "limit_respected": true
+    },
+    "results": [
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        },
+        {
+            "status": "cancelled"
+        }
+    ]
+}

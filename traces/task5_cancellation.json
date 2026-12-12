@@ -1,0 +1,13 @@
+{
+    "event": "cancellation_pipeline_execution",
+    "timestamp": "2026-12-12T15:59:14.055916+00:00",
+    "input_count": 20,
+    "completed_count": 0,
+    "cancelled_count": 20,
+    "failed_count": 0,
+    "peak_active_count": 4,
+    "max_concurrency": 4,
+    "cleanup_successful": true,
+    "limit_respected": true,
+    "status": "passed"
+}

@@ -1,0 +1,18 @@
+=================================================================
+TASK 5 — CANCELLATION
+=================================================================
+
+Total inputs: 20
+Completed: 0
+Cancelled: 20
+Failed: 0
+Maximum concurrency: 4
+Peak active operations: 4
+Remaining active operations: 0
+Elapsed seconds: 0.0604
+Cleanup successful: True
+Concurrency limit respected: True
+
+TASK 5 COMPLETED
+Trace: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\traces\task5_cancellation.json
+Output: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\evidence\outputs\task5_cancellation_output.json

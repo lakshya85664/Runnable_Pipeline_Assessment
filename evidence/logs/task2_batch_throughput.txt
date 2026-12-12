@@ -1,0 +1,21 @@
+=================================================================
+TASK 2 — BATCH THROUGHPUT BENCHMARK
+=================================================================
+
+SEQUENTIAL INVOKE
+Count: 50
+Time: 1.015382 seconds
+Throughput: 49.24 items/sec
+
+CONCURRENT BATCH
+Count: 50
+Max concurrency: 8
+Time: 0.144882 seconds
+Throughput: 345.11 items/sec
+
+Speedup: 7.01x
+Results identical: True
+
+TASK 2 COMPLETED
+Trace: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\traces\task2_batch_throughput.json
+Output: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Runnable_Pipeline_Assessment\evidence\outputs\task2_batch_throughput_output.json
